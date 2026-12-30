@@ -1,0 +1,19 @@
+package-lock.json
+  s_fdbb92ae6a96f8::t_d2433bffd32d83 28-30,38-40,55-57,72-74,89-91,106-108,123-125,140-142,160-162,180-182,200-202,220-222,240-242,260-262,276-292,294-296,311-313,328-330,888-905,948-950,970,977-979,983,993-1008,1019-1021,1025,1108-1110,1116-1117,1130-1131,1135
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "0f6635c16155b144fedd970b6a09a93908b81c93",
+  "prompts": {},
+  "sessions": {
+    "s_fdbb92ae6a96f8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "a37b8984-4df9-4fe9-ba19-70659cdc73eb",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "Mike Pointer <mpointer@gmail.com>"
+    }
+  }
+}
